@@ -1,0 +1,11 @@
+{
+  "name": "data-importer",
+  "version": "1.0.0",
+  "private": true,
+  "strapi": {
+    "name": "data-importer",
+    "displayName": "Data Importer",
+    "description": "CSV/Excel importer",
+    "kind": "plugin"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "kind": "collectionType",
+  "collectionName": "funds_data",
+  "info": {
+    "singularName": "fund-data",
+    "pluralName": "funds-data",
+    "displayName": "Fund Data"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "name": {
+      "type": "string"
+    },
+    "navpu": {
+      "type": "decimal"
+    }
+  }
+}
